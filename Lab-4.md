@@ -2,21 +2,21 @@
 
 ***
 
-**Criteria:** Connect a 10K pot to PA0, the thermistor as before to PA1, and the internal die temperature. ADC1 needs to read the values using an interrupt. You should also blink the on board LED at a ½ second rate. Print your thermistor value, your die temperature, and pot voltage to one decimal place on the SWV ITM Data Console. Make sure your main.c is documented appropriately. Upload main.c as main.txt.
+**Criteria:** Connect a 10K pot to PA0, the thermistor as before to PA1, and the internal die temperature. ADC1 needs to read the values using an interrupt. You should also blink the on board LED at a ½ second rate. Print your thermistor value, your die temperature, and pot voltage to one decimal place on the SWV ITM Data Console. Make sure your main.c is documented appropriately. Submit your main.c as main.txt.
 
-[Lab Document](https://github.com/user-attachments/files/24200178/Lab4.-.adcInt.pdf)
+### [Lab Document](https://github.com/user-attachments/files/24200178/Lab4.-.adcInt.pdf)
 
-[ADC Sampling Time](https://github.com/user-attachments/files/24200231/ADC.Sampling.Time.pdf)
+### [ADC Sampling Time](https://github.com/user-attachments/files/24200231/ADC.Sampling.Time.pdf)
 
 ***
 
-**Lab Demo** (the thermistor is incredibly finicky)
+### Lab Demo (the thermistor is incredibly finicky)
 
 https://github.com/user-attachments/assets/91104d71-410e-470a-83a7-3d5960abd40b
 
 ***
 
-**Lab Code**
+### Lab Code
 
 <details>
 <summary>Show code</summary>
