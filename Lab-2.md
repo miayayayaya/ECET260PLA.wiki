@@ -2,21 +2,21 @@
 
 **Criteria:** Modify your STM32CubeIDE project to use the blue button, B1 on the board. Save the project as gpio and regenerate your code. Modify your program to cycle the RGB LED s R→G→B. When the blue User button is pressed the LED should blink white. A press or release of the button should continue the stepping of the LED s in the correct order from its last position. The lights should blink at a 250mS rate. Publish your main.c source file.
 
-[Lab Document](https://github.com/user-attachments/files/24201322/ECET260.Lab2.1.pdf)
+### [Lab Document](https://github.com/user-attachments/files/24201322/ECET260.Lab2.1.pdf)
 
-[GPIO Configuration](https://github.com/user-attachments/files/24201336/GPIO.Configuration.pdf)
+### [GPIO Configuration](https://github.com/user-attachments/files/24201336/GPIO.Configuration.pdf)
 
-[Serial Wire Viewer and Debug](https://github.com/user-attachments/files/24201338/Serial.Wire.Viewer.and.Debug.pdf)
+### [Serial Wire Viewer and Debug](https://github.com/user-attachments/files/24201338/Serial.Wire.Viewer.and.Debug.pdf)
 
 ***
 
-**Lab Demo**
+### Lab Demo
 
 https://github.com/user-attachments/assets/d9e6b30e-ff5b-4979-bebe-9095f5e2687e
 
 ***
 
-**Lab Code**
+### Lab Code
 
 <details>
 <summary>Show code</summary>
