@@ -1,5 +1,5 @@
 # Labs for ECET 260
-## - [Home](https://github.com/miayayayaya/ECET260PLA/wiki/Home)
+- [Home](https://github.com/miayayayaya/ECET260PLA/wiki/Home)
 - [Lab 1](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-1)
 - [Lab 2](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-2)
 - [Lab 3](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-3)
