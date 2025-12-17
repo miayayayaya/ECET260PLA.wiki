@@ -1,17 +1,17 @@
 ### Lab 1 - helloWorld
 **Criteria:**  Demo the LEDs in your RGB LED lighting up one at a time, R -> G -> B at a 250ms on 250ms off rate for each LED. Use pins PB15, PB14, and PB13 for this. Submit your commented code for main.c for Part 3.
 
-[Lab Document](https://github.com/user-attachments/files/24199293/ECET260.-.Lab1.-.helloWorld.2.pdf)
+### [Lab Document](https://github.com/user-attachments/files/24199293/ECET260.-.Lab1.-.helloWorld.2.pdf)
 
 ***
 
-**Lab Demo**
+### Lab Demo
 
 https://github.com/user-attachments/assets/c27d9fb8-5b5c-443d-a917-caf7cb355add
 
 ***
 
-**Lab Code**
+### Lab Code
 
 <details>
 <summary>Show code</summary>
