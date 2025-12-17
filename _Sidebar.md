@@ -1,0 +1,13 @@
+# Labs for ECET 260
+- [Home](https://github.com/miayayayaya/ECET260PLA/wiki/Home)
+- [Lab 1](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-1)
+- [Lab 2](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-2)
+- [Lab 3](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-3)
+- [Lab 4](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-4)
+- [Lab 5](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
+- [Lab 6](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
+- [Lab 7](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
+- [Lab 8/9](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
+- [Lab 10](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
+- [Lab 11](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
+- [Lab 12](https://github.com/miayayayaya/ECET260PLA/wiki/Lab-)
